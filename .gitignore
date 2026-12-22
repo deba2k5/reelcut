@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+!examples/*.json

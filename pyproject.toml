@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reelcut"
+version = "0.1.0"
+description = "Turn a raw talking-head recording into a finished short video: cuts ums and pauses, cleans audio, fixes colour, adds captions and music."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["faster-whisper>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+reelcut = "reelcut.cli:main"
+
+[tool.setuptools]
+packages = ["reelcut"]
