@@ -27,7 +27,7 @@ Requirements: Python 3.9+ and [FFmpeg](https://ffmpeg.org/download.html).
 # Ubuntu:  sudo apt install ffmpeg
 # Windows: winget install ffmpeg
 
-git clone https://github.com/<your-username>/reelcut.git
+git clone https://github.com/deba2k5/reelcut.git
 cd reelcut
 pip install -e .
 ```
